@@ -2,7 +2,7 @@
 
 **Plataforma web gratuita de streaming de música**
 
-Proyecto integrador de la materia *Fundamentos de computación* (Grupo B).
+Proyecto integrador de la materia *Fundamentos de computación* (Grupo 1°B).
 
 **Integrantes del equipo:** Esmeralda López · Luis Estrella · Juan Gamboa  
 **Docente:** Ubaldo Narváez Montoya
